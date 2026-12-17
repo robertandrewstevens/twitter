@@ -1,0 +1,429 @@
+---
+title: "Untitled"
+output: html_document
+date: '2022-12-12'
+---
+
+https://twitter.com/ChristophMolnar/status/1570336874799190016
+
+
+Christoph Molnar
+@ChristophMolnar
+Most ML interpretation methods have a common enemy:
+
+Correlated features.
+
+They ruin interpretation both on a technical and a philosophical level.
+
+Why correlation is problematic, how to patch it, and why we have no cure.
+
+A thread 🧵
+2:01 AM · Sep 15, 2022
+
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Correlated features are the rule, not the exception.
+
+• Predicting bike rentals? Season and temperature are correlated.
+• Credit scoring? Income correlates with age, job, ...
+• Diagnosing patients? Blood values are correlated, like multiple markers of inflammation, ...
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+We'll use 3 points of view to understand the effect of correlation on interpretability:
+
+• Extrapolation
+• Entanglement
+• Latent variables
+
+Note: correlation here includes more general dependencies, not only linear correlation.
+
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Extrapolation
+
+Most model-agnostic interpretation methods require independent features.
+
+• Partial dependence plots
+• Shapley values
+• Permutation feature importance
+• ...
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+What happens when we ignore correlation and apply the interpretation methods anyways?
+
+We extrapolate data to unlikely regions.
+
+The method produces new data points that lie outside of the distribution, predicts them, and produces the interpretation with those points.
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Extrapolation is bad.
+
+• The model wasn't trained with data from extrapolated regions: the quality of predictions might be bad or unknowable.
+• Data might even be undefined in this region: 100kg baby
+• Unrealistic data points become part of the interpretation
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+We have the means to address the correlation problem.
+
+• Analyze correlated features in groups, like grouped importance
+• Decorrelate features, e.g. with PCA
+• Remove correlated features
+• Use conditional interpretation methods
+• ...
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Unfortunately, none of these patches is perfect.
+
+• A grouped analysis is often too crude
+• Decorrelation destroys feature interpretability
+• Removing features worsens model performance
+• Conditional interpretation is difficult.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+The conditional interpretation is worth looking deeper into. What is it?
+
+Many interpretation methods have a "marginal" and a "conditional" version. The marginal versions pretend that features are independent.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Conditional interpretation methods manipulate data but keep the conditional distribution intact.
+
+See conditional importance: Values are sampled based on the feature's distribution conditional on all other features.
+
+Also: M-Plot (cond. PDP), TreeSHAP (“tree_path_dependent”), ...
+
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Conditional interpretation fixes the extrapolation problem, but it has another problem: entanglement.
+
+Conditioning changes the interpretation, because it entangles the interpretation of a feature with its correlated features.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Example: Permutation feature importance: The increase in loss when we permute the values of a feature.
+
+Conditioning entangles the interpretation.
+
+Conditional feature importance: The increase in loss when we sample a feature, given that we know the values of all other features.
+
+
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Entanglement is bad because we usually want an isolated interpretation.
+
+We want to understand the isolated effect of temperature on bike rentals.
+
+We have a hard time interpreting some mashed-up effect of temperature, season, humidity, ...
+
+Similar to PCA versus origin features.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+You Can’t Have Your Cake And Eat It Too
+
+If you avoid extrapolation by using conditional interpretation, you entangle your interpretation.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+We shouldn't treat correlation as a technical issue. Instead, correlation indicates that features share information. They might be based on the same latent variable.
+
+Temperature and humidity are physically "correlated". They both have as latent variables the weather conditions.
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Isolated interpretation is desirable, but out of reach. We artificially create features in separate columns even though they might share a latent variable.
+
+You can duplicate a feature, train, interpret in isolation. Clearly meaningless. For correlation it's similar.
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+To summarize:
+
+• Correlation worsens interpretation
+• Correlation can cause extrapolation
+• We have patches to address correlation
+• Conditional interpretation entangles interpretation
+• Isolated interpretation is desirable, but artificially constructed
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+For more content on interpretable machine learning and being a mindful modeler, subscribe to my newsletter:
+
+mindfulmodeler.substack.com
+Mindful Modeler
+Better machine learning by thinking like a statistician. About model interpretation, paying attention to data, and always staying critical. Click to read Mindful Modeler, by Christoph Molnar, a...
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+In my book Interpretable Machine Learning, correlated features is also a constant theme, and for each interpretation method I discuss this issue:
+
+Interpretable Machine Learning: A Guide For Making Black Box Models Explainable
+Interpretable Machine Learning: A Guide For Making Black Box Models Explainable
+
+https://www.amazon.com/dp/B09TMWHVB4
+
+
+Maarten van Smeden
+@MaartenvSmeden
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Interesting thread. I'll give some mild push-back on some of this if that's ok
+
+1) it's a myth that most "simple" models have assumptions about independent features
+
+2) simple models with highly correlated can make fine predictions
+
+Performance of binary prediction models in high-correlation low-dimensional settings: a comparison...
+Background Clinical prediction models are developed widely across medical disciplines. When predictors in such models are highly collinear, unexpected or spurious predictor-outcome associations may...
+
+https://link.springer.com/article/10.1186/s41512-021-00115-5 [downloaded]
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 15
+Replying to 
+@MaartenvSmeden
+The thread isn't about linear regression. So there is no disagreement regarding 1) and 2). The assumptions of independence (at least implicitly) are for machine learning interpretation methods that are often based on sampling data. Like permutation feature importance
+
+
+Sebastian Raschka 📚
+@rasbt
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Nice thread! Q: how does correlation ruin interpretation via feature permutation importance, for example, if you shuffle features as groups like you would do with features from a one hot encodings? The problem is that there are too many overlapping groups to define I guess?
+
+
+Christoph Molnar
+@ChristophMolnar
+·
+Sep 16
+Replying to 
+@rasbt
+If the columns within the groups are not correlated with columns from outside, it's fine.
+But you only get one importance value for the entire group.
+
+
+On-Chained Neuroscientist ⚡⚛️
+@on_chained
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@readwise
+ save thread
+
+
+Sander
+@sandstep1
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Most ML interpretation methods have a common enemy:
+Correlated features. You wrote most, then which one is not? Seems to be you just afraid to say all of them?
+
+
+woof
+@newdata_learner
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@SaveToNotion
+ #thread #stats
+
+
+Gianluca Truda📍London
+@QVagabond
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+I’ve used hierarchical clustering to understand and visualise (linear) feature correlations *before* modelling. Then when I used SHAP to interpret my model, I could refer back to the correlated feature groups for a holistic perspective. 
+
+Thoughts?
+
+https://arxiv.org/abs/2105.06811 [downloaded]
+
+Nimrod Harel
+@harel_nimrod
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Attached here is a paper I wrote with 
+@UriObolski
+ and 
+@RanGiladBachrac
+,  where we approached this phenomenon using grouping 
+features w.r.t the value function (what you’ve mentioned as grouped features analysis).
+
+Inherent Inconsistencies of Feature Importance
+The black-box nature of modern machine learning techniques invokes a practical and ethical need for explainability. Feature importance aims to meet this need by assigning scores to features, so...
+
+https://arxiv.org/abs/2206.08204 [downloaded]
+
+
+José Manuel Sánchez
+@tulkas72
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@SaveToNotion
+ #thread #ML #MachineLearning
+
+
+Shahbaz Official
+@shahbazpfficial
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+From where did you learn all this man M interested. And want to learn more 
+
+
+Cyrille Nguetoum
+@CyrilleNguetoum
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@SaveToNotion
+  #thread
+
+
+Laura Chutny
+@lchutny
+·
+Sep 16
+Replying to 
+@ChristophMolnar
+@threadreaderapp
+ unroll
+
+
+Thread Reader App
+@threadreaderapp
+·
+Sep 16
+Replying to 
+@lchutny
+Hello, the unroll you asked for: https://threadreaderapp.com/thread/1570336874799190016.html Share this if you think it's interesting. 🤖
+
+
+Pratik Chandrani, Dr.
+@PratikChandrani
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@threadreaderapp
+ unroll
+
+
+Thread Reader App
+@threadreaderapp
+·
+Sep 15
+Replying to 
+@PratikChandrani
+Hallo, you can read it here: https://threadreaderapp.com/thread/1570336874799190016.html Share this if you think it's interesting. 🤖
+
+
+Arkapravaroy
+@Arkapravaroy7
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+@SaveToNotion
+ #Thread
+
+
+GIBSON HURST📊
+@gib_hurst
+·
+Sep 15
+Replying to 
+@ChristophMolnar
+Thank you for these great examples of correlated features. 
+
+They're always a pain.
+
+
+Stefan Haufe
+@sparsity
+·
+Sep 16
+Replying to 
+@ChristophMolnar
+Nice thread! See these papers, where we make similar points: 
+
+https://link.springer.com/article/10.1007/s10994-022-06167-y [downloaded]
+
+On the interpretation of weight vectors of linear models in multivariate neuroimaging
+The increase in spatiotemporal resolution of neuroimaging devices is accompanied by a trend towards more powerful multivariate analysis methods. Often…
+
+
+Germán CM
+@GermanicusCM
+·
+Sep 16
+Replying to 
+@ChristophMolnar
+I guess @yudapearl has a lot to say on this interesting thread?

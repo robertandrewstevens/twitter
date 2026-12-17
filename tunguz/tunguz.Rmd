@@ -1,0 +1,247 @@
+---
+title: "Untitled"
+output: html_document
+date: '2022-12-12'
+---
+
+https://twitter.com/tunguz/status/1578730907711655937
+
+
+Bojan Tunguz
+@tunguz
+This past week I came across another paper that purports to get the SOTA for NNs for tabular data. Due to the extreme penchant for exaggeration in this community, I have given up on checking most of these claims, but decided to take a look at this particular work. 
+
+FejGss3WYAMJGQY.png
+ 
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+Replying to 
+@tunguz
+I decided to check how does XGBoost *really* perform on the datasets used in the paper, and the results were not pretty. 
+
+2/6
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+The main takeaway: for all three datasets used in the paper, the reported performance of XGBoost was widely inaccurate and the real performance was much better than their best results.
+
+3/6
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+This lack of careful considerations is unfortunately extremely prevalent in the “NNs for tabular data research community.” 
+4/6
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+One gets a feeling that whole community has an actual disdain for tabular data, and a contempt to do all the important and necessary background work to get a better understanding of their subject matter.
+
+5/6
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+Read more in my latest Medium post: https://medium.com/@tunguz/another-deceptive-nn-for-tabular-data-the-wild-unsubstantiated-claims-about-constrained-f9450e911c3f
+
+Three XGBoost notebooks that I used can be found below:
+Loan dataset: https://github.com/tunguz/TabularBenchmarks/blob/main/datasets/loan/scripts/XGB_0.ipynb
+Blog dataset: https://github.com/tunguz/TabularBenchmarks/blob/main/datasets/blog/scripts/XGB_0.ipynb
+COMPAS dataset: https://github.com/tunguz/TabularBenchmarks/blob/main/datasets/compas/scripts/XGB_0.ipynb
+
+#DataScience #MachineLearning #DS #ML #AI 
+
+6/6
+
+TabularBenchmarks/XGB_0.ipynb at main · tunguz/TabularBenchmarks
+
+https://github.com/tunguz/TabularBenchmarks/blob/main/datasets/compas/scripts/XGB_0.ipynb
+
+
+Brendan Burke
+@realbrendanb
+·
+Oct 8
+Replying to 
+@tunguz
+Quote Tweet
+Brendan Burke
+@realbrendanb
+·
+Aug 31
+Society if neural nets improved models of tabular data twitter.com/OpenAI/status/…
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+Replying to 
+@realbrendanb
+More like "society if people just stopped trying to use neural nets with tabular data".
+
+
+Armand Olivares
+@ArmandOlivares3
+·
+Oct 8
+Replying to 
+@tunguz
+In my own work I always get excellent results every time I use Xgboost
+
+
+Kasper Groes Albin Ludvigsen
+@KasperGroes
+·
+Oct 9
+Replying to 
+@tunguz
+I share your sentiment. I recently compared XGBoost to two SOTA NN architectures in a forecasting task. XGB was slightly worse, but gave really good results almost right out of the box whereas the NNs required careful and expensive hyperparameter tuning and long training times
+
+
+Zachariah Marrero
+@ZachariahNKM
+·
+Oct 8
+Replying to 
+@tunguz
+I see this type of thing play out psychology papers all the time. In 100% of cases where I can check their code, when the XGBoost model performance was worse it has been due to poor or nonexistent tuning.
+
+
+Dr. Sasha Luccioni 💻🌎✨🤗
+@SashaMTL
+·
+Oct 8
+Replying to 
+@tunguz
+Very useful and much needed work!
+ 
+ 
+ 
+
+Vishal
+@vishal_balaji_
+·
+Oct 8
+Replying to 
+@tunguz
+Great post. Noticed a small typo here
+
+FejO-IUUUAIZO8j.jpeg
+
+
+Квадрупольний кажан
+@cvtalks
+·
+Oct 8
+Replying to 
+@tunguz
+In other words, before posting a paper 'proving' NN supremacy on tabular data, one should learn how to properly train XGBoost. Looks fair enough to me.
+
+
+João Tiago Ascensão
+@jtascensao
+·
+Oct 9
+Replying to 
+@tunguz
+Out of curiosity, what is your hypothesis on why that happens, i.e., gradient boosting outperforming deep learning on tabular data? What is the missing ingredient?
+
+
+Siphamandla Khumalo
+@sphak7
+·
+Oct 8
+Replying to 
+@tunguz
+I think it's also important to show train score so that we can understand the variance between train n test score.
+
+
+st4rfighter
+@st4rfighter
+·
+Oct 8
+Replying to 
+@tunguz
+I think people tend to underappreciate a critical fact in this discussion, which you mention: it’s not even about HPO. Xgboost is generally superior, *even when untuned*.
+
+
+Dhruv Nigam
+@druubeey
+·
+Oct 8
+Replying to 
+@tunguz
+And all this is even without tuning the hyper parameters?
+
+
+Nwobodo I.V 🇳🇬
+@lies_and_stats
+·
+Oct 9
+Replying to 
+@tunguz
+At this point, I think you should get a XGBOOST face tattoo lol
+
+
+Sid Radcliffe
+@sidradcliffe
+·
+Oct 8
+Replying to 
+@tunguz
+"We compared our child (a novel method that we have created) against other children (previous methods), and found that our own child was superior."
+
+
+क्रांतिकारी analyst
+@Data_Science81
+·
+Oct 8
+Replying to 
+@tunguz
+Eye opener 👏
+
+
+Mrinal Mathur
+@bobthemaster
+·
+Oct 8
+Replying to 
+@tunguz
+I'm curious if you did any analysis on TabNet too?
+
+TabNet: Attentive Interpretable Tabular Learning
+We propose a novel high-performance and interpretable canonical deep tabular data learning architecture, TabNet. TabNet uses sequential attention to choose which features to reason from at each...
+
+https://arxiv.org/abs/1908.07442
+
+
+data detective
+@iamcuriosity
+·
+Oct 8
+Replying to 
+@tunguz
+XGBoost is the baseline we need
+
+
+Bojan Tunguz
+@tunguz
+·
+Oct 8
+Replying to 
+@josephdviviano
+Wow, I really appreciate your testimony here! 🙏

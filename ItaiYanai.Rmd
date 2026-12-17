@@ -1,0 +1,108 @@
+---
+title: "Untitled"
+output: html_document
+date: '2022-12-16'
+---
+
+https://twitter.com/ItaiYanai/status/1501200088772890624
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+The topic of the 2nd session of the NYU 'Workshop on the Creative Scientific Process' was how - contrary to what the public believes - scientists mainly search for new questions, not answers. Here are my notes. See also the editorial with 
+@MartinJLercher:
+
+https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1902-1 [downloaded]
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+1. How did Einstein’s find the questions he solved?
+He didn’t have a top three list of open questions.
+He was not given the questions. He discovered them!
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+2. Science's unpredictability: If you compare a list of the great discoveries in the life sciences over the 25 years leading up to 2015 with the list of questions provided early on in this period, you notice very little overlap.
+
+FNVTP1cWQAUgXQJ.png
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+3. A wall of information? We have a false notion of the structure of knowledge, seeing knowledge as fitting together in ‘wall of knowledge’. Then, we tend to talk about “knowledge gaps”.
+
+FNVTbh4XIAAfGYF.jpeg
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+Unknown unknowns – A discovery is unexpected and may not fit neatly into our wall. A truly new question is an unknown unknown - we are neither aware of it nor do we understand it.
+
+FNU-oMiWYAQpxdQ.png
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+4. Refocusing: Questions that led to scientific breakthroughs. Some questions are so general that they do not provide a new direction towards an answer. Answering them requires a rephrasing (or refocusing) of the original to expose a new aspect - made possible after an insight.
+
+FNU-rPgXMAMXK26.jpeg
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+5. Telling stories: A new question is so powerful that it transforms our reality, erasing its own origin. It is hard to imagine that there ever was a time when the question was not there. In this sense, a major discovery is typically both the solution and the problem.
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+6. Feeling stupid: Finding the question can be extremely difficult psychologically. Scientists are often expected by the public to know it all, and yet, “feeling stupid” is a common mode of operation for us.
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+7. The limits of logic: If an idea is truly unexpected, then we could not have arrived at it solely through existing questions; instead, we had to navigate through night science, moving from disparate observations to previously unknown questions.
+
+FNU-5vKXEAg42Zp.png
+
+
+Itai Yanai
+@ItaiYanai
+8. The scientific method: The perceived (day science) & hidden (night science) view. While answering a question relies upon logic, coming up with a new question often rests on an illogical leap into the unknown—the hallmark of night science.
+
+FNU_FL9XIAMVsvL.jpeg
+
+
+Philipp Niethammer
+@NiethammerLab
+·
+Mar 8
+Replying to 
+@ItaiYanai
+Are there any classes about how to ask fundamental (i.e., not necessary novel) questions? People often attribute this to "talent", "intuition", "creativity" and other vague terms. Is there no method to teach and learn what is arguably at the heart of science?
+
+
+Itai Yanai
+@ItaiYanai
+·
+Mar 8
+Replying to 
+@NiethammerLab
+I love your question! 😃I don’t know of such a course for PI’s though I would love to enroll in one.. Maybe we should restart the NYC night science club?!

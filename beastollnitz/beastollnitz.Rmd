@@ -1,0 +1,185 @@
+---
+title: "Untitled"
+output: html_document
+date: '2022-12-15'
+---
+
+https://twitter.com/beastollnitz/status/1502356398084030467
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+I'll be highlighting some of my favorite technical books related to machine learning and applied math in a sequence of tweets. So stay tuned.
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+1) Data-driven modeling and scientific computation: methods for complex systems and bit data, by Nathan Kutz. A must for anyone interested in the intersection of machine learning and dynamical systems.
+
+amazon.com
+Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control
+Data-driven discovery is revolutionizing the modeling, prediction, and control of complex systems. This textbook brings together machine learning, engineering mathematics, and mathematical physics to...
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+2) Probabilistic ML, by 
+@sirbayes
+ (Kevin Murphy), his newest 2022 book. His excellent book "ML: a probabilistic perspective" from 2012 taught me a lot of what I know today. An updated book is almost too good to be true.
+
+amazon.com
+Probabilistic Machine Learning: An Introduction (Adaptive Computation and Machine Learning series)
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+3) I have no doubt that the impact of Deep Learning by 
+@goodfellow_ian
+, Yoshua Bengio, and Aaron Courville on the state of AI today is tremendous. It was the only resource on the topic when it came out, and today it's still among the best.
+
+amazon.com
+Deep Learning (Adaptive Computation and Machine Learning series)
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+4) "Pattern recognition and machine learning" by Chris Bishop is a book I still consult often when I need to go deeper on a particular ML technique. It's a 2006 book that has withstood the test of time.
+
+amazon.com
+Pattern Recognition and Machine Learning (Information Science and Statistics)
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+5) Data-driven science and engineering: ML, dynamical systems, and control, by Nathan Kutz. Another must-have book for anyone interested in ML and dynamical systems. This one is more of a beginner book, compared to the other one I recommended.
+
+amazon.com
+Data-Driven Modeling & Scientific Computation: Methods for Complex Systems & Big Data
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+6) The best book I have found on nonlinear dynamics: Nonlinear dynamics and chaos, by 
+@stevenstrogatz
+. This is a math book, not an ML book, but it's the one I consult most often when I'm working on the intersection of the two fields.
+
+amazon.com
+Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering, Second Edition (Studies in Nonlinearity)
+
+
+Bea Stollnitz
+@beastollnitz
+7) This is the book that taught me linear algebra, which I find essential to truly understanding how machine learning works: Numerical linear algebra by Trefethen. I still refer to it once in a while.
+
+amazon.com
+Numerical Linear Algebra
+This is a concise, insightful introduction to the field of numerical linear algebra. The clarity and eloquence of the presentation make it popular with teachers and students alike. The text aims to...
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+Replying to 
+@beastollnitz
+8) I'm currently learning genetic programming, a fascinating area of ML. Here's the book I can't put down at the moment: A field guide to genetic programming by Poli, Langdon and McPhee
+
+amazon.com
+A Field Guide to Genetic Programming
+Genetic programming (GP) is a systematic, domain-independent method for getting computers to solve problems automatically starting from a high-level statement of what needs to be done. Using ideas...
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+Replying to 
+@willf___
+What!!! Better buy paperback!
+
+
+Floreat Gobshite
+@L_A_Scott_
+·
+Mar 12
+Replying to 
+@beastollnitz
+A great book. As an undergrad, I snuck into his Numerical Methods for PDEs and his facility with the concepts was invaluable.  Also cool matlab eigenvalue plots.  It stuck. Link to free text here. btw, one his students co-developed Julia - Alan Edelman.
+
+https://people.maths.ox.ac.uk/trefethen/pdetext.html
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 12
+Replying to 
+@L_A_Scott_
+That’s very cool! Julia is promising. Thanks for posting the link!
+
+
+Ricardo Biloti 🐘 @biloti@ursal.zone
+@rbiloti
+·
+Mar 11
+Replying to 
+@beastollnitz
+ and 
+@stevenstrogatz
+Great book. I love it's LU factorization construction. The way it links linear algebra and algorithms makes me adopt it as a top reference in first numerical linear aspects course.
+
+
+Bea Stollnitz
+@beastollnitz
+·
+Mar 11
+Replying to 
+@rbiloti
+ and 
+@stevenstrogatz
+I can see why you would choose this book.
+
+
+Steffen WH Pflug
+@schonschleudern
+·
+Mar 11
+Replying to 
+@beastollnitz
+ and 
+@stevenstrogatz
+
+FNnA5jpXMAE-S93.png
+
+
+Chara_tt
+@chara663
+·
+Mar 11
+Replying to 
+@beastollnitz
+ and 
+@stevenstrogatz
+Thank you for sharing! 🙏 Could you suggest one book for sequences and/or series as well..?
+
+
+ŽËRØÇØØL
+@ButchL2022
+·
+Mar 12
+Replying to 
+@beastollnitz
+Numerical Linear Algebra....I hated Algebra...crap....

@@ -1,0 +1,126 @@
+---
+title: "Untitled"
+output: html_document
+date: '2022-12-16'
+---
+
+https://twitter.com/MeganRisdal/status/1527306157383069697
+
+meg.ehh @MeganRisdal
+Yesterday I asked some Kagglers about their favorite creative ideas with real-world applicability that they found through Competitions ... 
+
+They're very cool so I'm sharing them in a thread (add your own!) 👇
+8:12 AM · May 19, 2022
+
+meg.ehh @MeganRisdal · May 19
+Replying to @MeganRisdal
+[Adversarial Validation] by 
+@tng_konrad (who also recently published The Kaggle Book avail on Amazon!) HT @YifanX
+
+https://www.kaggle.com/code/konradb/adversarial-validation
+
+Adversarial validation
+Explore and run machine learning code with Kaggle Notebooks | Using data from Toxic Comment Classification Challenge
+
+meg.ehh @MeganRisdal · May 19
+[1D CNN] for deep learning on tabular data by Kaggler baosenguo HT @marktenenholtz
+
+https://www.kaggle.com/c/lish-moa/discussion/202256
+
+Mechanisms of Action (MoA) Prediction
+Can you improve the algorithm that classifies drugs based on their biological activity?
+
+meg.ehh @MeganRisdal · May 19
+[Feature Selection Using Null Importances] by Kaggler and VP of Data Science @ 
+@h2oai ogrellier HT @YifanX
+
+https://kaggle.com/code/ogrellier/feature-selection-with-null-importances
+
+meg.ehh @MeganRisdal · May 19
+["FRUFS" Unsupervised Feature Selection] by @jonathanrlarkin HT @carlolepelaars
+
+https://www.kaggle.com/code/marketneutral/frufs-unsupervised-selection/notebook
+
+[FRUFS] Unsupervised Selection
+Explore and run machine learning code with Kaggle Notebooks | Using data from multiple data sources
+
+meg.ehh @MeganRisdal · May 19
+[Denoising Auto-Encoders] for financial applications by Kaggler gogo827jz HT @carlolepelaars
+
+https://www.kaggle.com/code/gogo827jz/jane-street-supervised-autoencoder-mlp
+
+Jane Street: Supervised Autoencoder MLP
+Explore and run machine learning code with Kaggle Notebooks | Using data from Jane Street Market Prediction
+
+federico @pvt_morsak · May 20
+Replying to @MeganRisdal
+@SaveToNotion #Thread
+
+enamya 🐍 @_Enamya · May 20
+Replying to @MeganRisdal
+@SaveToNotion #thread #Ai #Kaggle
+
+MLWave @MLWave · May 19
+Replying to 
+@MeganRisdal
+Treating everything like a (visual) bag of words. 
+
+https://kaggle.com/c/galaxy-zoo-the-galaxy-challenge
+
+Support for NLP is fairly wide (also with databases). So you can turn time-series data or categorical aggregations into powerful embeddings, with n-grams, tf-idf, and SVD, NMF, W2Vdict, or KNN-centroids...
+
+https://www.kaggle.com/c/galaxy-zoo-the-galaxy-challenge
+
+Galaxy Zoo - The Galaxy Challenge
+Classify the morphologies of distant galaxies in our Universe
+
+Walter Reade @WalterReade · May 19
+Replying to @MLWave and @MeganRisdal
+This was one of my favorite examples: "BERT in chemistry"
+
+https://www.kaggle.com/c/champs-scalar-coupling/discussion/106572
+
+Predicting Molecular Properties
+Can you measure the magnetic interactions between a pair of atoms?
+
+Mark Tenenholtz @marktenenholtz · May 19
+Replying to @MeganRisdal
+This is an amazing list! Kaggle is a treasure trove of knowledge.
+
+Mo GH @MoGH84060364 · May 22
+Replying to @MeganRisdal
+Thank you for sharing
+
+Vadim @vad13irt · May 19
+Replying to @MeganRisdal
+Time to learn!
+
+Dan Ofer @ EMNLP22 @danofer · May 19
+Replying to @MeganRisdal
+Swapout noise (from porto seguro). 
+
+Entity embeddings (TS ~7th place, rossman)
+
+Aniket @ani_kulkar · May 19
+Replying to @MeganRisdal
+Thus is a list containing diverse applications. Thank you for sharing.
+
+MomentaryMike @MikeMomentary · May 19
+Replying to @MeganRisdal
+@readwise save thread
+
+br3k2 @br3k2 · May 22
+Replying to @MeganRisdal
+@readwise save thread
+
+B. Copeland AKA 'Bilalexander The Great' @BCopela80821946 · May 20
+Replying to @MeganRisdal
+Exceptional list and tweet!
+
+Snowflake @bashirkabirz · May 20
+Replying to @MeganRisdal
+Thanks!
+
+Shubham Sarraf @coder_shubham · May 20
+Replying to @MeganRisdal and @kaggle
+Great list...:D
